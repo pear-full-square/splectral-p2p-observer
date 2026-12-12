@@ -12,5 +12,7 @@
   "devDependencies": {
     "hypercore-crypto": "3.7.0",
     "p2p-node": "*"
-  }
+  },
+  "status": "unknown",
+  "pending": []
 }
